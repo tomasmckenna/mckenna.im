@@ -1,0 +1,79 @@
+body {
+	background-color: white;
+	color:#000;
+	font-size:16px;
+  font-family: 'Lato', sans-serif;
+	font-weight:300;
+	font-style: normal;
+	margin: 0;
+	padding:0;
+}
+
+a {
+	color: blue;
+	text-decoration: none;
+}
+
+p {
+	line-height: 2;
+}
+
+.main {
+	width: 100%;
+}
+
+.flex {
+	display: -webkit-box;      /* OLD - iOS 6-, Safari 3.1-6 */
+	display: -moz-box;         /* OLD - Firefox 19- (buggy but mostly works) */
+	display: -ms-flexbox;      /* TWEENER - IE 10 */
+	display: -webkit-flex;     /* NEW - Chrome */
+	display: flex;             /* NEW, Spec - Opera 12.1, Firefox 20+ */
+}
+
+.flex-center {
+	justify-content: center;
+}
+
+div.main-item {
+	width: 30%;
+	padding: 1%;
+	 vertical-align: top;
+}
+
+div.main-item img {
+	width: 100%;
+ height: 100%;
+ object-fit: contain;
+	margin-top:10%;
+	 vertical-align: top;
+}
+
+div.main-area {
+	text-align: left;
+	width: 90%;
+	flex-wrap: wrap;
+	//flex-direction: column;
+	//align-items:center;
+}
+
+h1 {
+	font-family: 'Zilla Slab', 'Helvetica Neue', 'Helvetica', sans-serif;
+	font-weight:300;
+	line-height: 0;
+	padding: 7% 0 0 0;
+	font-size:350%;
+	text-align: center;
+}
+
+/* All media query specific thingies*/
+
+@media only screen and (max-width: 922px) {
+
+}
+
+@media only screen and (min-width: 769px) {
+}
+
+@-ms-viewport{
+    width: device-width;
+}
