@@ -1,0 +1,109 @@
+:root,
+[data-md-color-scheme="slate"] {
+    --md-default-bg-color: #000000;
+    --md-default-bg-color--light: #000000;
+    --md-default-bg-color--lighter: #080808;
+    --md-default-bg-color--lightest: #111111;
+
+    --md-default-fg-color: #ffffff;
+    --md-default-fg-color--light: #eeeeee;
+    --md-default-fg-color--lighter: #cccccc;
+    --md-default-fg-color--lightest: #666666;
+
+    --md-primary-fg-color: #000000;
+    --md-primary-bg-color: #ffffff;
+
+    --md-typeset-color: #ffffff;
+    --md-typeset-a-color: #00e5ff;
+    --md-accent-fg-color: #ffffff;
+
+    --md-code-bg-color: #0a0a0a;
+    --md-code-fg-color: #ffffff;
+    --md-footer-bg-color: #000000;
+    --md-footer-bg-color--dark: #000000;
+}
+
+/* Pure black throughout */
+body,
+.md-main,
+.md-header,
+.md-tabs,
+.md-sidebar,
+.md-nav,
+.md-footer,
+.md-search__form,
+.md-search__output {
+    background-color: #000000 !important;
+}
+
+/* Remove right-hand table of contents */
+.md-sidebar--secondary {
+    display: none !important;
+}
+
+/* Allow content to occupy the available width */
+.md-grid {
+    max-width: 100%;
+}
+
+.md-content {
+    max-width: none;
+}
+
+/* Bright white headings */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5 {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* High-contrast links */
+.md-typeset a {
+    color: #00e5ff;
+}
+
+.md-typeset a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Navigation */
+.md-nav__link {
+    color: #dddddd;
+}
+
+.md-nav__link--active {
+    color: #00e5ff !important;
+}
+
+/* Subtle borders */
+.md-header {
+    border-bottom: 1px solid #333333;
+    box-shadow: none;
+}
+
+.md-typeset table:not([class]) {
+    background: #000000;
+    border: 1px solid #444444;
+}
+
+/* Square photographs */
+#random-gallery img {
+    border-radius: 0 !important;
+    display: block;
+}
+
+/* Mobile gallery */
+@media screen and (max-width: 600px) {
+    #random-gallery {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+
+.md-sidebar--primary {
+    display: none !important;
+}
+

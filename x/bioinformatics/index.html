@@ -1,0 +1,4010 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://mckenna.im/x/bioinformatics/">
+      
+      
+        <link rel="prev" href="../bio-rag/">
+      
+      
+        <link rel="next" href="../camping/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Bioinformatics - McKenna Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/black.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#bioinformatics" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="McKenna Wiki" class="md-header__button md-logo" aria-label="McKenna Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            McKenna Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Bioinformatics
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="McKenna Wiki" class="md-nav__button md-logo" aria-label="McKenna Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    McKenna Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4_pfa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 pfa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5x_running_buffer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5x running buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../7_bean_chili/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7 bean chili
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about.me/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About.me
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../agarose_gel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agarose gel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../american_pancakes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    American pancakes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animal_responsibilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animal responsibilities
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animal_transfer_for_pfa_perfusion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animal transfer for pfa perfusion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../applications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Submitted Applications.
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../arch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../banana_bread/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Banana bread
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../banana_pancakes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Banana pancakes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bean_burgers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bean burgers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../beta_gal_staining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Beta gal staining
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bio-rag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bio rag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bioinformatics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../camping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Camping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cell_freezing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cell freezing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cells_for_storm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cells for storm
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cells_on_coverslip/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cells on coverslip
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chicken_vindaloo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CHICKEN VINDALOO
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chickpea_bread/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chickpea bread
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chocolate_balls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chocolate balls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ciabatta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ciabatta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../citrate_buffer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Citrate buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conan_curry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONAN CURRY
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conky
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contact/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contact
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cookies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cookies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../core_values/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Core values
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cycles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Warrior Monk Daily Ritual Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dan_dan_noodles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dan dan noodles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../defence_details/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Defence details
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../doxycycline_protocol_and_labels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Doxycycline protocol and labels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../drive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Drive
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../easy_bread/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Easy bread
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../f4_80/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    F4 80
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../falafel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Falafel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../falafel_hummus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Falafel hummus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chase Flow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fried_chicken_curry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CONAN CURRY
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gallery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Photography
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gel_electrophoresis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gel electrophoresis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../general_tips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Immunology and sectioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../great_expectations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Great expectations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../human_lmna_exons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human lmna exons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../human_lmna_exons_intron_11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human lmna exons intron 11
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../human_lmna_full_sequence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human lmna full sequence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../human_lmna_progerin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Human lmna progerin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hummus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hummus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../invest_in_mother/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Invest in mother
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../japanese_pancakes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Japanese pancakes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../jordaertskockssoppa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jordärtskockssoppa med potatis och örtdressing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kofta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VEGETARIAN KOFTA CURRY
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kwoon_wok/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kwoon wok
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kyckling_teriyaki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kyckling teriyaki
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lasagne/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LASAGNE
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lentil_soup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lentil soup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../louise_s_laetta_noettkakor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Louise s laetta noettkakor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../louise_s_twisted_baguettes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Louise s twisted baguettes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mayo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mayo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../media/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Media
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mikael_s_dal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mikael s dal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../morot_stekakor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Morot stekakor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../naan_bread/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Naan bread
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nacl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nacl
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../other_cookies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rye Chocolate Chip Cookies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../other_other_cookies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Other other cookies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../other_wok/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Other wok
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../p1-python/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2-Week Python Learning Plan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../palt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Palt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pancakes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pancakes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pcr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pcr
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pita_bread/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pita bread
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pizza/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pizza
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../play/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Play
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../porridge_bread/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Porridge bread
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../press/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Press
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../primate_gaze/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Primate gaze
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../public_key/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Public key
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ragsiktskakor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ragsiktskakor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../red_curry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Red curry
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rhubarb_chutney/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rhubarb chutney
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rice_balls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rice balls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ripa_buffer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ripa buffer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rss/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rss
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sauce/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sauce
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../shakshuka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shakshuka Soup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../soda_bread/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soda bread
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../spagbol/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spagbol
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../stock_solutions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stock solutions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../storm_sample_preparation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ￼￼STORM Sample Preparation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sudan_iv_staining_of_aortas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sudan iv staining of aortas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../super/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Super
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sven_s_sphincter_smasher/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sven s sphincter smasher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../taco_lasagne/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Taco lasagne
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tbst/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tbst
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tech/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tech
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tomas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tomas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tomas_projects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tomás
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tris-hcl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tris hcl
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tris_high_saline_triton/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tris High Saline Triton (THZT)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ugnspannkaka/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ugnspannkaka
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vesper/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vesper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../waffles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Waffles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wallenburgare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wallenburgare
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wholemount_for_adipose/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wholemount for adipose
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wok/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wok
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wok_wok_wok_wok/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Wok wok wok wok
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../work_at_mother/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work at mother
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_113" >
+        
+          
+          <label class="md-nav__link" for="__nav_113" id="__nav_113_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Images
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_113_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_113">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Images
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../images/gallery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gallery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_114" >
+        
+          
+          <label class="md-nav__link" for="__nav_114" id="__nav_114_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Playground
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_114_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_114">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Playground
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../playground/playground/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PlayGround
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="bioinformatics">Bioinformatics</h1>
+<table>
+<thead>
+<tr>
+<th>Application</th>
+<th>URL</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SAMtools</td>
+<td><a href="http://samtools.sourceforge.net/%7CFile">http://samtools.sourceforge.net/%7CFile</a> format conversion</td>
+<td></td>
+</tr>
+<tr>
+<td>Cufflinks</td>
+<td><a href="http://cufflinks.cbcb.umd.edu/manual.html%7CAssembles">http://cufflinks.cbcb.umd.edu/manual.html%7CAssembles</a> a transcript from the raw reads</td>
+<td></td>
+</tr>
+<tr>
+<td>Cuffmerge</td>
+<td></td>
+<td>Merge together different cufflinks assemblies</td>
+</tr>
+<tr>
+<td>Cuffdiff</td>
+<td></td>
+<td>Examines changes in gene expression between samples</td>
+</tr>
+<tr>
+<td>Tophat</td>
+<td><a href="http://ccb.jhu.edu/software/tophat/index.shtml%7CAligns">http://ccb.jhu.edu/software/tophat/index.shtml%7CAligns</a> RNA seq. reads to a reference genome</td>
+<td></td>
+</tr>
+<tr>
+<td>IGB</td>
+<td><a href="http://bioviz.org/igb/overview.html%7CGenome">http://bioviz.org/igb/overview.html%7CGenome</a> viewer, that can visualise the RNAseq data with transcripts at the bottom like IGV.</td>
+<td></td>
+</tr>
+<tr>
+<td>IGV</td>
+<td><a href="https://www.broadinstitute.org/igv/home%7CGenome">https://www.broadinstitute.org/igv/home%7CGenome</a> browser</td>
+<td></td>
+</tr>
+<tr>
+<td>Trinity</td>
+<td><a href="http://trinityrnaseq.sourceforge.net/%7CConstructs">http://trinityrnaseq.sourceforge.net/%7CConstructs</a> a transcript from RNA seq data without the need for a reference genome</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Illumina hiseq gives 100-150 bp reads that have ends of decreased quality. They are in a raw file (FASTQ), which is then aligned to a reference genome (mapped) to give a BAM file. This file of mapped reads still contains all the reads that were not mapped. SAM files are uncompressed BAM files. Samtools is good for converting between the different file formats and filtering etc. includes co-eds and the full seq of reads and the parts unmapped. Everything is in there.</p>
+<p>If it maps it maps, the low quality parts won’t map and are not erroneous.</p>
+<p>\&lt;diagram&gt;</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FASTQ</td>
+<td>-@2</td>
+<td>Tophat</td>
+<td>-@2</td>
+<td>BAM</td>
+<td>-@2</td>
+<td>Cufflinks</td>
+<td>-@2</td>
+<td>Cuffmerge</td>
+<td>-@2</td>
+<td>Cuffdiff</td>
+</tr>
+<tr>
+<td></td>
+<td>:</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>L</td>
+<td>~</td>
+<td>~</td>
+<td>BAM</td>
+<td>-@2</td>
+<td>Cufflinks</td>
+<td>-@2</td>
+<td>Cuffmerge</td>
+<td>-@2</td>
+<td>Cuffdiff</td>
+</tr>
+</tbody>
+</table>
+<p>\&lt;/diagram&gt;</p>
+<p>\&lt;diagram&gt;</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Experiment</td>
+<td>-@2</td>
+<td>Tophat</td>
+<td>-@2</td>
+<td>BAM</td>
+<td>-@2</td>
+<td>Cufflinks</td>
+<td>-@2</td>
+<td>Cuffmerge</td>
+<td>-@2</td>
+<td>Cuffdiff</td>
+</tr>
+<tr>
+<td></td>
+<td>:</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>L</td>
+<td>~</td>
+<td>~</td>
+<td>Timepoint 1</td>
+<td>-@2</td>
+<td>Cufflinks</td>
+<td>-@2</td>
+<td>Cuffmerge</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>:</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>L</td>
+<td>~</td>
+<td>~</td>
+<td>Timepoint 2</td>
+<td>-@2</td>
+<td>Cufflinks</td>
+<td>-@2</td>
+<td>Cuffmerge</td>
+<td>-@2</td>
+<td>Cuffdiff</td>
+</tr>
+</tbody>
+</table>
+<p>\&lt;/diagram&gt;</p>
+<p>Servers: tintin.uppmax.uu.se<br />
+milou.uppmax.uu.se<br />
+Initial commands:<br />
+module load bioinfo-tools<br />
+module avail<br />
+module load <em>*application*/*version number*</em><br />
+e.g. module load cufflinks/2.1.1<br />
+——————– /sw/mf/milou/bioinfo-tools/annotation ———————</p>
+<pre><code> AAT/r03052011    cegma/2.4.010312    delly/0.3.3   (D)    maker/2.31   (D)
+ augustus/2.7     delly/0.0.11        maker/2.28
+</code></pre>
+<p>——————— /sw/mf/milou/bioinfo-tools/alignment ———————</p>
+<pre><code> MUMmer/3.22     (D)    exonerate/2.2.0
+ MUMmer/3.23            fasta/36.3.6d
+ anfo/0.97              geneid/1.4.4
+ anfo/0.98       (D)    gmap-gsnap/2014-01-21
+ barrnap/0.2            hmmer/2.3.2-gcc
+ blast/2.2.15           hmmer/2.3.2-intel
+ blast/2.2.18           hmmer/3.0-gcc
+ blast/2.2.23+          hmmer/3.0-intel
+ blast/2.2.23           hmmer/3.0
+ blast/2.2.24+          hmmer/3.1b1-gcc
+ blast/2.2.24    (D)    hmmer/3.1b1-intel         (D)
+ blast/2.2.25+          lastz/1.03.54
+ blast/2.2.25           maq/0.7.1
+ blast/2.2.26           mosaik-aligner/1.0.1388   (D)
+ blast/2.2.27+          mosaik-aligner/1.1.0021
+ blast/2.2.28+          mosaik-aligner/2.2.3
+ blat/34                mpiblast/1.6.0
+ bwa/0.5.8a             muscle/3.8.31
+ bwa/0.5.9              pfam_scan/1.3
+ bwa/0.6.1              rnammer/1.2
+ bwa/0.6.2              splitseek/1.3.2
+ bwa/0.7.4              splitseek/1.3.4           (D)
+ bwa/0.7.5a             trf/4.07b
+ bwa/0.7.8       (D)    wise2/2.2.0
+ clustalo/1.2           wise2/2.4.1               (D)
+ clustalw/2.1
+</code></pre>
+<p>——————— /sw/mf/milou/bioinfo-tools/assembly ———————-</p>
+<pre><code> A5-miseq/20140113           abyss/1.3.5-max
+ AMOS/3.0.0                  abyss/1.3.5
+ BESST/1.0.4.3               abyss/1.3.7-k128
+ BESST/1.0.4.4        (D)    abyss/1.3.7-max
+ CAP3/CAP3                   abyss/1.3.7
+ GARM/0.7                    allpathslg/47300
+ MaSuRCA/2.0.3.1             allpathslg/49618       (D)
+ MaSuRCA/2.1.0               cabog/8.1
+ MaSuRCA/2.2.1        (D)    mira/3.0.0
+ PCAP/PCAP                   mira/3.2.0
+ Ray/0.0.4                   mira/3.4.0.1
+ Ray/0.0.7            (D)    mira/4.0.0rc4
+ Ray/1.6.1                   mira/4.0.2             (D)
+ Ray/2.3.0                   pmap/2010-11-25
+ abyss/1.2.3                 soapdenovo/1.05
+ abyss/1.2.4                 soapdenovo/2.04-r240   (D)
+ abyss/1.2.5          (D)    spades/2.5.1
+ abyss/1.2.7-maxk96          spades/3.0.0           (D)
+ abyss/1.2.7                 velvet/1.0.03          (D)
+ abyss/1.3.0                 velvet/1.1.04_K101
+ abyss/1.3.2                 velvet/1.1.04
+ abyss/1.3.3-k96             velvet/1.1.07
+ abyss/1.3.3                 velvet/1.2.10
+ abyss/1.3.4
+</code></pre>
+<p>———————– /sw/mf/milou/bioinfo-tools/misc ————————</p>
+<pre><code> AlienTrimmer/0.4.0                  jellyfish/1.1.11
+ BclConverter/1.7.1                  jellyfish/2.0.0        (D)
+ BioPerl/1.6.1_PERL5.10.1     (D)    ltr-finder/1.0.5
+ BioPerl/1.6.1_PERL5.12.3            matrix2png/1.2.1
+ BioPerl/1.6.1                       mimar/20101217
+ BioPerl/1.6.922                     mutect/1.1.5
+ FastQC/0.6.1                        picard/1.40
+ FastQC/0.7.2                 (D)    picard/1.41
+ FastQC/0.10.1                       picard/1.59
+ FastQC/0.11.1                       picard/1.64
+ FastQC/0.11.2                       picard/1.69
+ Fastx/0.0.13                        picard/1.85
+ Fastx/0.0.14                 (D)    picard/1.92
+ GeneMark/2.3-es                     picard/1.114           (D)
+ IGV/1.5.51                          plink/1.07
+ IGV/2.3.17                   (D)    plinkseq/0.8
+ IGVtools/2.2.1                      preseq/0.1.0
+ IGVtools/2.3.17              (D)    prodigal/2.60
+ IM/20091217                         pysam/0.6
+ MACS/1.4.1                          pysam/0.7.7-py3
+ MACS/1.4.2                   (D)    pysam/0.7.7            (D)
+ Mothur/1.30.1                       quast/2.2
+ Mothur/1.33.3                (D)    rsem/1.2.12
+ RepeatExplorer/0.9.7.6              rseqc/2.3
+ RepeatMasker/3.3.0                  rseqc/2.3.6            (D)
+ RepeatMasker/4.0.1           (D)    samtools/0.1.7a
+ RepeatModeler/1.0.7                 samtools/0.1.8
+ SPP/1.11                            samtools/0.1.9
+ SeqPrep/2013-11-14                  samtools/0.1.12-10
+ SeqTools/4.20                       samtools/0.1.16
+ Stacks/1.12                         samtools/0.1.18
+ Stacks/1.19                  (D)    samtools/0.1.19        (D)
+ TrimGalore/0.3.3                    seqmonk/v0.21.0
+ artemis/15.0.0                      seqtk/1.0
+ bamtools/2.3.0                      sickle/1.210
+ biopython/1.56                      snap/2013-02-16
+ bismark/0.12.2                      snpEff/2.0.3
+ breakdancer/1.4.4-u7                snpEff/2.0.5
+ cellprofiler/20111024               snpEff/3.4
+ cramtools/2.0                       snpEff/3.6             (D)
+ eigensoft/4.2                       soapcorrector/1.0
+ eigensoft/5.0.1              (D)    sratools/2.3.5
+ emmax/beta-07Mar2010                subread/1.4.5
+ fastPHASE/1.4.0                     tabix/0.2.6
+ fastq_screen/0.3.1                  trinity/2011-05-13
+ fastq_screen/0.4.3           (D)    trinity/2011-10-29
+ freebayes/0.8.9                     trinity/2011-11-26
+ freebayes/0.9.4_2012-04-16          trinity/2012-04-27
+ freebayes/0.9.4                     trinity/2012-06-08
+ freebayes/0.9.8              (D)    trinity/2013-08-14
+ gcta/0.92.0                         trinity/2014-04-13     (D)
+ gcta/0.92.6                         trinotate/2013-08-26
+ gcta/0.93.9                  (D)    trinotate/2013-11-10   (D)
+ genometools/1.3.5                   usearch/5.2.32
+ htseq/0.4.6                         usearch/5.2.236
+ htseq/0.5.1                         usearch/7.0.1090       (D)
+ htseq/0.6.1                  (D)
+</code></pre>
+<p>——————— /sw/mf/milou/bioinfo-tools/phylogeny ———————</p>
+<pre><code> MEGAN/4.70.4                mrbayes/3.2.3a-mpi
+ MEGAN/5.1.5          (D)    mrbayes/3.2.3a       (D)
+ beagle/1.0.0                paml/4.6
+ beagle/2.1           (D)    phast/1.3
+ beast/1.7.5                 phylobayesmpi/1.3b
+ beast/2.1.2          (D)    phylobayesmpi/1.4f
+ concaterpillar/1.4          phylobayesmpi/1.5a   (D)
+ garli/0.96b8         (D)    raxml/old-version
+ garli/2.0                   raxml/7.0.4
+ mrbayes/3.1.2-mpi           raxml/7.2.7
+ mrbayes/3.2.0-mpi           raxml/7.2.8
+ mrbayes/3.2.0               raxml/7.4.7
+ mrbayes/3.2.1-mpi           raxml/8.0.20-mpi
+ mrbayes/3.2.1               raxml/8.0.20         (D)
+ mrbayes/3.2.2
+</code></pre>
+<p>——————— /sw/mf/milou/bioinfo-tools/pipelines ———————</p>
+<pre><code> Qiime/1.4.0                  cufflinks/0.8.3   (D)    star/2.3.0e     (D)
+ Qiime/1.5.0                  cufflinks/0.9.1          star/2.3.1o
+ Qiime/1.6.0                  cufflinks/0.9.2          tophat/1.0.14   (D)
+ Qiime/1.8.0           (D)    cufflinks/0.9.3          tophat/1.1.0
+ ab_wtp/1.1                   cufflinks/1.0.0          tophat/1.1.3
+ bowtie/0.12.6         (D)    cufflinks/1.0.1          tophat/1.2.0
+ bowtie/0.12.7                cufflinks/1.0.3          tophat/1.3.3
+ bowtie/0.12.8                cufflinks/1.1.0          tophat/1.4.0
+ bowtie/0.12.9                cufflinks/1.2.1          tophat/2.0.0
+ bowtie/1.0.0                 cufflinks/1.3.0          tophat/2.0.3
+ bowtie/1.0.1                 cufflinks/2.0.0          tophat/2.0.4
+ bowtie2/2.0.0-beta5          cufflinks/2.0.2          tophat/2.0.8b
+ bowtie2/2.0.0-beta6          cufflinks/2.1.1          tophat/2.0.10
+ bowtie2/2.0.2         (D)    cutadapt/1.2.1           tophat/2.0.11
+ bowtie2/2.1.0                cutadapt/1.3
+ bowtie2/2.2.3                cutadapt/1.4.2    (D)
+</code></pre>
+<p>—————— /sw/mf/milou/bioinfo-tools/sw_collections ——————-</p>
+<pre><code> 454-dataanalysis/2.3            GATK/2.7.2
+ 454-dataanalysis/2.5.3          GATK/2.8.1
+ 454-dataanalysis/2.6            GATK/3.1.1            (D)
+ 454-dataanalysis/2.9     (D)    HiSeq/0.9
+ 454-dataprocessing/2.3          annovar/2011.02.20
+ BEDTools/2.10.0                 annovar/2011.05.06
+ BEDTools/2.11.2                 annovar/2012.02.23
+ BEDTools/2.16.2          (D)    annovar/2012.05.25
+ CASAVA/1.7.0                    annovar/2013.09.12    (D)
+ CASAVA/1.8.2             (D)    bcl2fastq/1.8.3
+ GATK/1.0.4105                   bioscope/1.2.1-node
+ GATK/1.0.5365                   bioscope/1.2.1        (D)
+ GATK/1.0.5909                   bioscope/1.3.1
+ GATK/1.2.12                     chipster/webstart
+ GATK/1.4.5                      emboss/6.3.1
+ GATK/1.4.21                     emboss/6.4.0          (D)
+ GATK/1.5.11                     staden/2.0.0b6        (D)
+ GATK/1.5.21                     vcftools/0.1.8a
+ GATK/2.1.13                     vcftools/0.1.11
+ GATK/2.3.6                      vcftools/0.1.12       (D)
+ GATK/2.5.2
+</code></pre>
+<p>————————– /sw/mf/milou/applications —————————</p>
+<pre><code> R/2.8
+ R/2.8.1
+ R/2.10.1
+ R/2.11.1                                       (D)
+ R/2.12.1
+ R/2.12.2
+ R/2.13.0
+ R/2.14.0
+ R/2.15.0
+ R/2.15.1
+ R/2.15.2
+ R/3.0.1
+ R/3.0.2
+ R/3.1.0
+ circos/0.66
+ comsol/4.4
+ desmond/2.2
+ desmond/2.4
+ desmond/2.4.2.1                                (D)
+ elk/2.2.10
+ envi/4.8
+ gamess/20070324R1                              (D)
+ gamess/20101001R1-kalkyl-intel-12.1-mvapich2
+ gamess/20101001R1-old-broken-do-not-use
+ gamess/20110818R1-kalkyl-intel12.0-mvapich2
+ gaussian/g03.d02
+ gaussian/g03.e01                               (D)
+ gaussian/g03
+ gaussian/g09.a02
+ gaussian/g09.c01
+ gnuplot/4.4.3
+ gromacs/4.5.5
+ gromacs/4.6.3                                  (D)
+ irods/swestore_legacy
+ irods/swestore                                 (D)
+ irods/test
+ matlab/7.4
+ matlab/7.8
+ matlab/7.10
+ matlab/7.13
+ matlab/8.0
+ matlab/8.1                                     (D)
+ molcas/7.8.082
+ nonmem/nm_7.1.0_g_reg                          (D)
+ nonmem/nm_7.1.2_g_big
+ nonmem/nm_7.1.2_g_reg
+ nonmem/nm_7.1.2_i_big
+ nonmem/nm_7.1.2_i_reg
+ nonmem/nm_7.2.0_g
+ nonmem/nm_7.2.0_i
+ rspt/r1887
+ siesta/3.2-pl4_intel_mkl
+ stata/12
+ tmux/1.9a
+ turbo/6.1
+ vasp/4.6_intel_mkl
+ vasp/5.2_intel_mkl
+ vasp/5.2.8_intel_mkl
+ vasp/5.2.11_intel_mkl
+ vasp/5.3.3_intel_mkl                           (D)
+ vesta/3.1.7
+ vtk/6.1.0
+ www-tools/1.2
+</code></pre>
+<p>————————— /sw/mf/milou/build-tools —————————</p>
+<pre><code> boost/1.55.0    cmake/2.8.6    cmake/2.8.12.2   (D)
+</code></pre>
+<p>—————————- /sw/mf/milou/compilers —————————-</p>
+<pre><code> ant/1.8.1     intel/14.0                    (D)    python/2.6.6         (D)
+ ddt/3.2.1     java/sun_jdk1.6.0_04                 python/2.7i
+ gcc/system    java/sun_jdk1.6.0_18                 python/2.7
+ gcc/4.5       java/sun_jdk1.7.0_25          (D)    python/2.7.1
+ gcc/4.5.3     julia/0.3.0-prerelease+3043          python/2.7.4
+ gcc/4.6       perl/5.18.2                          python/2.7.6
+ gcc/4.6.2     pgi/11.10                            python/3.1
+ gcc/4.6.3     pgi/12.4                             python/3.1.2
+ gcc/4.6.4     pgi/12.5                             python/3.1.3
+ gcc/4.7.0     pgi/12.10                            python/3.2.4
+ gcc/4.7.2     pgi/13.10                            python/3.3
+ gcc/4.7.3     pgi/14.1                             python/3.3.1
+ gcc/4.8.0     pgi/14.2                             ruby/2.0.0_p353
+ gcc/4.8.1     pgi/14.3                             sunstudio/12.1u1     (D)
+ gcc/4.8.2     pgi/2011                             sunstudio/12.1
+ intel/10.1    pgi/2012                             totalview/8.8.0-2
+ intel/11.0    pgi/2013                             totalview/8.9.2-0
+ intel/11.1    pgi/2014                      (D)    totalview/8.9.2-2
+ intel/12.0    python/2.5                           totalview/8.10.0-1   (D)
+ intel/12.1    python/2.6                           valgrind/3.4.1
+ intel/13.0    python/2.6.1
+ intel/13.1    python/2.6.5
+</code></pre>
+<p>————————— /sw/mf/milou/environment —————————</p>
+<pre><code> arc/0.8    bioinfo-tools    build-tools    fysast    uppmax    uppmax.bak
+</code></pre>
+<p>—————————- /sw/mf/milou/libraries —————————-</p>
+<pre><code> fftw/2.1.5          scalapack/1.8.0-openmpi-1.4.2-pgi-acml
+ fftw/3.2.2   (D)    scalapack/1.8.0-openmpi-1.4.2-intel-mkl   (D)
+ fftw/3.3.3          zlib/1.2.8
+</code></pre>
+<p>—————————- /sw/mf/milou/parallel —————————–</p>
+<pre><code> gnuparallel/20140222          openmpi/1.4.2    openmpi/1.6.5
+ intelmpi/4.1                  openmpi/1.4.3    openmpi/1.7
+ mpjexpress/v0.38              openmpi/1.4.5    openmpi/1.7.3
+ openmpi/default        (D)    openmpi/1.5.3    openmpi/1.7.4
+ openmpi/1.3.3                 openmpi/1.6      openmpi/1.7.5
+ openmpi/1.4                   openmpi/1.6.3
+ openmpi/1.4.1                 openmpi/1.6.4
+
+Where:
+ (D):  Default Module
+</code></pre>
+<p>Use “module spider” to find all possible modules. Use “module keyword key1 key2 …” to search for all possible modules matching any of the “keys”.</p>
+<p>IGV genome viewer. to view, the grey horizontal lines are the reads, the thin lines are spliced open reads (in order to map to genome). If it matches the mRNA; but the intron is gone, that part needs to be spliced open to map to the genome, hence the thin lines. Each row is a list of many reads.</p>
+<p>Then CUFFLINKS, uses all the reads and assembles a transcript. That gives a single transcript from the collective reads. The transcripts are connected by the thin lines meaning spliced regions, and each transcript is a separate blue line. That is a visualised BAM file.</p>
+<p>So for us we need to find a mouse reference genome, probably already in IGV. Otherwise dl it and import genome.</p>
+<p>Reads that match the intron seq of the genome will be from pre-mRNA and that is pre-spliced mRNA.</p>
+<p>These could look like isoforms, but actually can be introns that are from pre-mRNA and that can be problematic. Cufflinks can show these with multiple glue lines of transcript assemblies. They are just artefacts.</p>
+<p>The RNA was poly-A selected and that preferentially chooses mature mRNA, avoiding the latter problem. But you get the 3’ end selected more, because that’s where the poly-A tail is. This three-prime bias in polyA-selected ran-seq can confuse cufflinks. It can show different starting sites for the 5’ exon because of this, although that can be a genuine result also. Very low coverage on the 5’ end might mean no transcript can be assembled.</p>
+<p>Stranded data means that the machine is remembering which strand of the cDNA was sequenced. For genes that are very close together (like in fungi) stranded data means you avoid lumping all the reads into just one big transcript erroneously. And if there is something transcribed on the other strand like an miRNA, then it is good to be stranded.</p>
+<p>Trinity. Takes all reads, finds overlapped regions and does it w/o the genome. It just uses the reads, and attempts to make transcripts from that. it uses fastq files, which are the raw, unmapped data files. Gives more partial transcripts. Good to use with cufflinks, although cufflinks is good for us because we have a model organism and there is a great genome for us to use.</p>
+<p>The assembled transcript we can BLAST, or match to the genome.</p>
+<p>BLAT, for mapping the trinity output to genome.</p>
+<p>A mapper that is splice-site aware, (tophat or star), is needed for us. And the program they used to make the BAM files is something we need to know, did they have splice-site aware assembler, so we can see the intron locations.</p>
+<p>FPKMs, (Isoform-level relative abundance in Fragments Per Kilobase of exon model per Million mapped fragments) Cufflinks gives this information.</p>
+<p>Cuffdiff, gets an annotation file, with all the diff info in that file (the diff genes needed to be compared), cuffdiff looks at features you give it, examining differential expression, so we can run on cufflinks the two different time-points, and then check it with cuffdiff.</p>
+<p>????^^????? Ref genome, ref annotation. Cuffdiff will look for the isoforms only that are in the mouse reference annotation file.</p>
+<p>Run cufflinks first on the datasets, it will assemble new transcripts from that, and then give that reference to cuffdiff that will find the isoforms that are in that data. So you can say hey cuffdiff, compare 1,2,3 from time point 1 with 1, 2, 3 with time point 2. Or run Cufflinks with the diff datasets (each time point) alone, and then use cuffmerge to join them, and then use cuffdiff. Cuffmerge will merge the identical parts keeps separate the differing data parts, giving a GTF file which you can visualise in IGV/IGB etc.(GFF/GTF) is shown as a list of all items, each row is a gene or something and then it shows co-ords for each thing, the seqid, the source, the attributes and so on. Then that is fed into cuffdiff and that program will look at the comparison of expression of those differing parts. It will look for stuff that is in the list of features, and in the same co-ords and compare these things.</p>
+<p>Flowchart</p>
+<p>(Tophat (fastq)) or BAM file</p>
+<p>Cufflinks with reference (BUT, make new transcripts). Cufflinks can look for transcripts only in the reference file, but we also want it to find new ones that are only in our data.</p>
+<p>Cuffmerge to unite the data as above.</p>
+<p>Cuffdiff to get differential expression.</p>
+<p>The option is to run all the data through cufflinks together, or separate the two groups and then do cuffmerge.</p>
+<p>Ref: <a href="https://pubmed.ncbi.nlm.nih.gov/22383036/">PubMed: 22383036</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.highlight", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
