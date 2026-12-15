@@ -1,0 +1,48 @@
+.theme {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    display: flex;
+    padding: 3px;
+    border-radius: 24px;
+    background: #fff;
+    color: #17212b;
+    box-shadow: 0 2px 12px #0003;
+    font: bold 14px Arial, sans-serif;
+}
+.theme button {
+    border: 0;
+    border-radius: inherit;
+    padding: 10px 16px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+.theme button[aria-pressed="true"] {
+    background: #17212b;
+    color: white;
+}
+.theme button:focus-visible {
+    outline: 3px solid #278aff;
+}
+@media (max-width: 720px) {
+    .theme { position: static; margin-top: 16px; }
+    .title-wrapper h2 { margin: 0; font-size: clamp(28px, 8vw, 48px); }
+}
+html.dark body {
+    background-color: #05070a;
+    background-image: url('4._X133-04_A_lamin_B_mab_Z-stack.png');
+    background-size: cover;
+    background-position: center;
+    color: #f5f7fb;
+}
+.dark .title-wrapper {
+    text-shadow: 0 2px 5px black, 0 0 18px black;
+}
+.dark .content-wrapper {
+    background: rgba(10, 15, 23, 0.93);
+}
+.dark a { color: #8ddcff; }
+.dark .theme { background: #17212b; color: white; }
+.dark .theme button[aria-pressed="true"] { background: white; color: #17212b; }
